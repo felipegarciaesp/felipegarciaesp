@@ -16,9 +16,15 @@ En esta sección reúno códigos y planillas que utilizo en el desarrollo de pro
 
 ### Extracción y procesamiento de datos meteorológicos, fluviométricos y otros
 
-#### [Código para la extracción de datos de estaciones DGA](https://github.com/felipegarciaesp/Datos_DGA)
+En esta sección dejo 3 códigos que automatizan el proceso de descarga y agregación temporal de datos descargados desde la [plataforma nueva de la DGA](https://mapas2.mop.gob.cl/).
 
-Este código automatiza la extracción de datos de estaciones meteorológicas de la DGA a partir de archivos `.txt` descargados desde la [plataforma nueva de la DGA](https://mapas2.mop.gob.cl/).
+#### [1) Código para la extracción de datos de estaciones DGA](https://github.com/felipegarciaesp/Datos_DGA)
+
+Este código automatiza la extracción de datos de estaciones de la DGA a partir de archivos `.txt` descargados desde la plataforma DGA.
+
+#### [2) Código para el procesamiento de datos de estaciones DGA](https://github.com/felipegarciaesp/Procesamiento_DGA)
+
+Este código automatiza el procesamiento de datos de las estaciones DGA descargadas con el código anterior. Toma los datos diarios descargados y los agrega a nivel mensual y anual, además de mostrar tablas de disponibilidad de datos y resumen de cada estación.
 
 ### Productos grillados
 
